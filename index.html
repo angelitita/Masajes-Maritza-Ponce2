@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO y Metadatos - Cambiar aquí -->
+  <title>Masajes para ella y él</title>
+  <meta name="description" content="Masajes profesionales y personalizados en Metepec. Bienestar, tacto consciente y máxima discreción. Reserva por WhatsApp." />
+  <link rel="canonical" href="https://www.masajesmaritzaponce.com/" />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph (para Facebook, etc.) -->
+  <meta property="og:title" content="Masajes para ella y él" />
+  <meta property="og:description" content="Bienestar, tacto consciente y máxima discreción. Reserva por WhatsApp." />
+  <meta property="og:image" content="https://www.masajesmaritzaponce.com/assets/masaje1.jpg" />
+  <meta property="og:url" content="https://www.masajesmaritzaponce.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Masajes para ella y él" />
+  <meta name="twitter:description" content="Bienestar, tacto consciente y máxima discreción. Reserva por WhatsApp." />
+  <meta name="twitter:image" content="https://www.masajesmaritzaponce.com/assets/masaje1.jpg" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* Estilos personalizados para fuentes */
+    body {
+      font-family: 'Montserrat', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif;
+    }
+    /* Estilos para animaciones de scroll */
+    .scroll-animate {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .scroll-animate-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-animate {
+        transition: none;
+      }
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Masajes Maritza Ponce",
+    "description": "Spa profesional enfocado en bienestar y masajes terapéuticos.",
+    "image": "https://www.masajesmaritzaponce.com/assets/masaje1.jpg",
+    "@id": "",
+    "url": "https://www.masajesmaritzaponce.com/",
+    "telephone": "+527224037649", // <!-- Reemplazar con el número de teléfono real -->
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Metepec",
+      "addressCountry": "MX"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "21:00"
+    },
+    "sameAs": [
+      "https://www.facebook.com/tupagina", // <!-- Reemplazar con redes sociales -->
+      "https://www.instagram.com/tupagina"
+    ] 
+  }
+  </script>
+
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#0a0a0a] text-white">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
